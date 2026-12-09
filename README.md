@@ -1,6 +1,10 @@
 # Groot-project
 > This is a fan based project inspired by Gardian of the galaxy character Groot. 
 ![image of page](image.png)
+
+## AI Usage
+In this Project I didn't used ai At all. Because that wasn't neccessary.
+
 ## How do I use
 Go to
 ```
