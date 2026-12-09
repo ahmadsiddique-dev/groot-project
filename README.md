@@ -4,7 +4,7 @@
 ## How do I use
 Go to
 ```
-http://ahmadsiddique.dev
+https://groot-project.vercel.app
 ```
 and you'll be able to access it.
 
@@ -12,7 +12,7 @@ and you'll be able to access it.
 Git must be install on your system
 ### Clone it
 ```
-git clone http...
+git clone https://github.com/ahmadsiddique-dev/groot-project.git
 ```
 
 ### Run it 
@@ -21,8 +21,8 @@ Open index.html in your brower
 ## How do I contribute init
 Fork the repo 
 ```
-http...
+https://github.com/ahmadsiddique-dev/groot-project.git
 ```
-Open a PR 
-```
-```
+Open a PR and I will merge it
+
+## 💛 Happy Coding 🩷
